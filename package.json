@@ -1,6 +1,6 @@
 {
   "name": "website",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -10,15 +10,16 @@
     "deploy": "npm run build && npx gh-pages -d dist"
   },
   "dependencies": {
-    "help": "^3.0.2",
-    "vue": "^3.2.13"
+    "vue": "^3.5.46"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^5.2.4",
-    "eslint": "^7.32.0",
-    "eslint-plugin-vue": "^8.0.3",
-    "sass": "^1.77.6",
-    "vite": "^6.0.0"
+    "@vitejs/plugin-vue": "^6.0.11",
+    "eslint": "^10.16.0",
+    "eslint-plugin-vue": "^10.13.0",
+    "vue-eslint-parser": "^10.5.0",
+    "sass": "^1.108.2",
+    "vite": "^8.4.0",
+    "vite-plugin-vue-devtools": "^8.2.1"
   },
   "eslintConfig": {
     "root": true,
