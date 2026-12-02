@@ -3,7 +3,8 @@
 const props = defineProps({
   side: { // the default is right
     type: String,
-    required: false
+    required: false,
+    default: "right"
   },
   year: {
     type: String,
@@ -47,8 +48,8 @@ document.addEventListener("DOMContentLoaded", function () {
 });</script>
 
 <template>
-  <div class="row" :class="side">
-    <div class="card" :class="side" :id="year">
+  <div class="row" :class="props.side">
+    <div class="card" :class="props.side" :id="props.year">
       <div class="logo"><slot name="logo"></slot></div>
       <div class="img"><slot name="img"></slot></div>
       <div class="desc"><p><slot name="desc"></slot></p><span class="dots">...</span></div>
@@ -56,9 +57,9 @@ document.addEventListener("DOMContentLoaded", function () {
     </div>
     <div class="line">
       <div class="circle"></div>
-      <div class="link" :class="side"></div>
+      <div class="link" :class="props.side"></div>
     </div>
-    <div class="date" :class="side"><h2><slot name="date"></slot></h2></div>
+    <div class="date" :class="props.side"><h2><slot name="date"></slot></h2></div>
   </div>
 </template>
 

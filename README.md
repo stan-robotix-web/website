@@ -4,31 +4,31 @@ VueJS project using Vite for deployment and preview.
 
 ## Project setup
 
-```
+```sh
 npm install
 ```
 
 ### Compiles and hot-reloads for development
 
-```
+```sh
 npm run dev
-```
-
-### Show the latest build in a localhost
-
-```
-npm run serve
 ```
 
 ### Compiles and minifies for production
 
-```
+```sh
 npm run build
+```
+
+### Show the latest build in a localhost
+
+```sh
+npm run preview
 ```
 
 ### To deploy to Github Pages
 
-```
+```sh
 npm run deploy
 ```
 
@@ -49,7 +49,7 @@ To add a component :
 
 1. create a `ComponentName.vue` inside `./src/components/`.
    - put and complete this inside :
-    ```
+    ```vue
     <script setup></script>
 
     <template>
@@ -63,6 +63,3 @@ To add a component :
 2. You can now add this component to a page by using `import ComponentName from '../../src/components/ComponentName.vue'` in the `<script setup>`, and using it with the `<ComponentName/>` tag inside the html.
 
 If needed, you can see an example in the commit `main home page component add`
-
-
-
