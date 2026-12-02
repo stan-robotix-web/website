@@ -7,6 +7,7 @@ import HomeInstaFeed from "../components/HomeInsta.vue";
 </script>
 
 <template>
+
   <BaseHeader />
 
   <main>
@@ -22,14 +23,16 @@ import HomeInstaFeed from "../components/HomeInsta.vue";
     <HomePhoto />
     <HomeInstaFeed />
   </main>
+
   <BaseFooter />
+
 </template>
 
 <style scoped lang="scss">
-@import "../assets/base.scss";
+@use "../assets/base.scss";
 
 h1 span {
-  background-color: $accent;
+  background-color: base.$accent;
   border-radius: 1em;
   padding: 5px 0.5em;
   color: white;

@@ -1,24 +1,9 @@
+<script setup>
+import {isActive} from "../javascript/DetectActivePage.js";
+</script>
 <script>
 export default {
-  // FONCTIONS JAVASCRIPT QUI PERMETTENT DE DÉTECTER SI ON EST SUR UNE CERTAINE PAGE
-  // but : highlight le bouton de la page sur lequel on se trouve
   methods: {
-    getBasePath() {
-      const pathArray = window.location.pathname.split('/');
-      // Supposons que le chemin de base soit le nom du dépôt, ici 'website'
-      return `/${pathArray[1]}`;
-    },
-    isActive(path) {
-      const basePath = this.getBasePath();
-      const currentPath = window.location.pathname;
-
-      // Vérifiez si le chemin est la racine et que le path spécifié est '/home.html'
-      if (currentPath === `${basePath}/` && path === '/home.html') {
-        return true;
-      }
-      return currentPath === `${basePath}${path}`;
-    },
-
     openNav() {
       this.$refs.nav.style.transform = "translateX(0px)";
     },
@@ -39,26 +24,26 @@ export default {
       <li>
         <p>Team <i class="fa-solid fa-caret-down"></i></p>
         <ul>
-          <a :class="{ active: isActive('/about/') }" href="/wip/">
+          <a :class="{ active: isActive('/about/') }" href="/about/">
             <li>About</li>
           </a>
           <a :class="{ active: isActive('/history/') }" href="/wip/">
             <li>History</li>
           </a>
-          <a :class="{ active: isActive('/join/') }" href="/wip/">
+          <a :class="{ active: isActive('/join/') }" href="/join/">
             <li>Join</li>
           </a>
         </ul>
       </li>
-      <li><a :class="{ active: isActive('/robots/') }" href="/wip/">Robots</a></li>
-      <li><a :class="{ active: isActive('/outreach/') }" href="/wip/">Outreach</a></li>
+      <li><a :class="{ active: isActive('/robots/') }" href="/robots/">Robots</a></li>
+      <li><a :class="{ active: isActive('/outreach/') }" href="/outreach/">Outreach</a></li>
       <li><a :class="{ active: isActive('/sponsors/') }" href="/sponsors/">Sponsors</a></li>
     </ul>
   </nav>
 </template>
 
 <style scoped lang="scss">
-@import "../assets/base.scss";
+@use "../assets/base.scss";
 
 .openButton {
   display: none;
@@ -86,8 +71,7 @@ nav {
     display: flex;
     gap: 10px;
 
-    a,
-    p {
+    a, p {
       margin: 0;
       text-decoration: none;
       color: inherit;
@@ -98,7 +82,7 @@ nav {
       display: flex;
       justify-content: center;
       align-items: center;
-      outline: 0px solid $primary;
+      outline: 0px solid base.$primary;
       position: relative;
       z-index: 2;
     }
@@ -111,13 +95,13 @@ nav {
 
     a:hover {
       transition: all 0.5s ease;
-      background-color: rgba($secondary, $alpha: 0.2);
-      outline: 1px solid $secondary;
+      background-color: rgba(base.$secondary, $alpha: 0.2);
+      outline: 1px solid base.$secondary;
     }
 
     a.active {
       color: white;
-      background-color: $secondary;
+      background-color: base.$secondary;
     }
   }
 
@@ -132,7 +116,7 @@ nav {
 
     ul {
       height: auto;
-      background: $grey;
+      background: base.$grey;
       padding-top: 40px;
       transform: translateY(-40px);
       border-radius: 10px;
@@ -169,7 +153,7 @@ ul li ul:focus {
     top: 10px;
     right: 10px;
     font-size: 24px;
-    background-color: $background;
+    background-color: base.$background;
     width: 40px;
     height: 40px;
     border-radius: 50%;
@@ -185,7 +169,7 @@ ul li ul:focus {
     top: 0px;
     right: 0px;
     padding: 8px 20px;
-    background-color: $background;
+    background-color: base.$background;
     z-index: 3;
     transform: translateX(110%);
 
@@ -215,7 +199,7 @@ ul li ul:focus {
           transform: translate(0, 0);
           background-color: transparent;
           font-size: 90%;
-          color: $secondary;
+          color: base.$secondary;
 
           li {
             padding: 0;

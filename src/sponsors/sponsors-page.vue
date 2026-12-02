@@ -5,7 +5,9 @@ import SponsorsLogos from "../../src/components/SponsorsLogos.vue";
 </script>
 
 <template>
+
   <BaseHeader />
+
   <main>
     <h1>Sponsors</h1>
     <h3>Our Sponsors</h3>
@@ -16,20 +18,16 @@ import SponsorsLogos from "../../src/components/SponsorsLogos.vue";
         A donation could help us with our future projects and competitions,
         especially with the cost of materials, tools and travel expenses.
       </p>
-      <a class="wishlist" href="/pdf/Wishlist.pdf" download>
+      <a class="pdf-link" href="/pdf/Wishlist.pdf" download>
         <!-- the link on the deployed version goes to "public/pdf..." -->
-        <img src="../../src/components/icons/PDF_file_icon.svg" />See our
-        Wishlist PDF
+        <img src="../../src/components/icons/PDF_file_icon.svg" />
+        See our Wishlist PDF
       </a>
 
       <div class="donate-button">
-        <a
-          class="donate"
-          href="https://fondation.stanislas.qc.ca/fcs-1/don-en-ligne/stan-robotix-40"
-          target="_blank"
-          rel="noopener noreferrer"
-          >Donate <i class="fa-solid fa-chevron-right"></i
-        ></a>
+        <a class="donate" href="https://fondation.stanislas.qc.ca/fcs-1/don-en-ligne/stan-robotix-2026-40"
+          target="_blank" rel="noopener noreferrer">Donate <i class="fa-solid fa-chevron-right"></i>
+        </a>
       </div>
     </section>
 
@@ -42,23 +40,31 @@ import SponsorsLogos from "../../src/components/SponsorsLogos.vue";
 
     <h3>Documents</h3>
     <section class="docs">
-      <a class="wishlist" href="/pdf/Sponsorship_file.pdf" download>
+      <a class="pdf-link" href="/pdf/STAN ROBOTIX - SPONSORSHIP 2025-2026.pdf" download>
         <!-- the link on the deployed version goes to "public/pdf..." -->
         <img src="../../src/components/icons/PDF_file_icon.svg" />
         Sponsorship File
       </a>
-      <a class="wishlist" href="/pdf/FundingRequestLetter.pdf" download>
+      <a class="pdf-link" href="/pdf/STAN ROBOTIX - DOSSIER COMMANDITE 2025-2026.pdf" download>
         <!-- the link on the deployed version goes to "public/pdf..." -->
-        <img src="../../src/components/icons/PDF_file_icon.svg" />Funding
-        Request Letter
+        <img src="../../src/components/icons/PDF_file_icon.svg" />
+        Dossier Commandite
+      </a>
+      <a class="pdf-link" href="/pdf/FundingRequestLetter.pdf" download>
+        <!-- the link on the deployed version goes to "public/pdf..." -->
+        <img src="../../src/components/icons/PDF_file_icon.svg" />
+        Funding Request Letter
       </a>
     </section>
   </main>
+
   <BaseFooter />
+
 </template>
 
 <style scoped lang="scss">
-@import "../assets/base.scss";
+@use "../assets/base.scss";
+@use "sass:color";
 
 section.docs {
   display: flex;
@@ -69,7 +75,7 @@ section.docs {
   a {
     font-size: 1.5em;
     font-weight: 500;
-    color: $accent;
+    color: base.$accent;
     text-decoration: none;
     display: flex;
     align-items: center;
@@ -92,27 +98,28 @@ main {
     text-align: center;
     width: max-content;
     margin: 0.75em auto 15px;
-    color: darken($secondary, 10%);
+    color: color.adjust(base.$secondary, $lightness: -10%);
   }
 }
 
 .donating {
   h2 {
-    color: $text;
+    color: base.$text;
   }
+
   background-color: white;
   box-shadow: 0 0 10px rgba(black, 0.1);
 }
 
 a {
-  color: $accent;
+  color: base.$accent;
 
   &:hover {
     text-decoration: underline;
   }
 }
 
-a.wishlist {
+a.pdf-link {
   font-weight: 500;
   margin-top: 2em;
   width: max-content;
@@ -130,7 +137,7 @@ p {
 }
 
 a.donate {
-  background-color: $accent;
+  background-color: base.$accent;
   color: white;
   font-size: 1.5em;
   padding: 0.5em 1.4em;
@@ -144,8 +151,8 @@ a.donate {
 
   &:hover {
     background-color: rgba(white, 0.5);
-    color: $accent;
-    outline: 3px solid $accent;
+    color: base.$accent;
+    outline: 3px solid base.$accent;
   }
 }
 </style>

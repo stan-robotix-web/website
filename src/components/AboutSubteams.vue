@@ -57,19 +57,6 @@ document.addEventListener("DOMContentLoaded", function () {
                     </ul>
                 </div>
             </div>
-            <div class="design subteam">
-                <div class="subteamName">
-                    <h3>Design<span class="arrow"><i class="fa-solid fa-chevron-up"></i></span></h3>
-                </div>
-                <div class="subteamExplanation">
-                    <ul>
-                        <li>Use SND's ideas to recreate precisely the macanisms in CAD</li>
-                        <li>Create models for the robot and other smaller parts</li>
-                        <li>Use 3D software such as Onshape</li>
-                        <li>Plan out the precise materials and screws that will be used by construction</li>
-                    </ul>
-                </div>
-            </div>
             <div class="construction subteam">
                 <div class="subteamName">
                     <h3>Construction<span class="arrow"><i class="fa-solid fa-chevron-up"></i></span></h3>
@@ -106,12 +93,25 @@ document.addEventListener("DOMContentLoaded", function () {
                     </ul>
                 </div>
             </div>
+            <div class="design subteam">
+                <div class="subteamName">
+                    <h3>Design<span class="arrow"><i class="fa-solid fa-chevron-up"></i></span></h3>
+                </div>
+                <div class="subteamExplanation">
+                    <ul>
+                        <li>Use SND's ideas to recreate precisely the macanisms in CAD</li>
+                        <li>Create models for the robot and other smaller parts</li>
+                        <li>Use 3D software such as Onshape</li>
+                        <li>Plan out the precise materials and screws that will be used by construction</li>
+                    </ul>
+                </div>
+            </div>
         </div>
     </main>
 </template>
 
 <style scoped lang="scss">
-@import "../assets/base.scss";
+@use "../assets/base.scss";
 
 $grid-columns: 3;
 $grid-rows: 3;
@@ -142,36 +142,36 @@ $grid-rows: 3;
     width: max-content;
     margin: 15px auto;
 
-    border-bottom: 4px solid $blue;
+    border-bottom: 4px solid base.$blue;
 }
 
 .programming {
-    background-image: url("images/Subteams_images_Temp/ProgTeam_Picture.jpg");
+    background-image: url("images/Subteams_images/Subteams_images_Temp//ProgTeam_Picture.jpg");
     grid-area: programming;
 }
 
 .SND {
-    background-image: url("images/Subteams_images_Temp/SnDTeam_Picture.jpg");
+    background-image: url("images/Subteams_images/Subteams_images_Temp//SnDTeam_Picture.jpg");
     grid-area: SND;
 }
 
 .construction {
-    background-image: url("images/Subteams_images_Temp/ConstructionTeam_Picture.jpg");
+    background-image: url("images/Subteams_images/Subteams_images_Temp//ConstructionTeam_Picture.jpg");
     grid-area: construction;
 }
 
 .marketing {
-    background-image: url("images/Subteams_images_Temp/MarketingTeam_Picture.jpg");
+    background-image: url("images/Subteams_images/Subteams_images_Temp//MarketingTeam_Picture.jpg");
     grid-area: marketing;
 }
 
 .medias {
-    background-image: url("images/Subteams_images_Temp/MediasTeam_Picture.jpg");
+    background-image: url("images/Subteams_images/Subteams_images_Temp//MediasTeam_Picture.jpg");
     grid-area: medias;
 }
 
 .design {
-    background-image: url("images/Subteams_images_Temp/DesignTeam_Picture.jpg");
+    background-image: url("images/Subteams_images/Subteams_images_Temp//DesignTeam_Picture.jpg");
     grid-area: design;
 }
 
@@ -179,33 +179,33 @@ $grid-rows: 3;
     display: flex;
     max-height: 20%;
     height: 100%;
-    background-color: $primary;
-    color: $text;
+    background-color: base.$primary;
+    color: base.$text;
     align-items: center;
     justify-content: center;
 
     h3 {
         width: 100%;
-        color: $blue;
+        color: base.$blue;
         cursor: pointer;
         text-align: center;
         padding: calc(4vh - 12px) 0;
         margin: 0;
 
         .arrow {
-            color: $accent;
+            color: base.$accent;
             margin-left: 5px;
         }
     }
 
     h3:hover {
-        color: $accent;
+        color: base.$accent;
         font-weight: 1000;
     }
 }
 
 .subteamExplanation {
-    background-color: $primary;
+    background-color: base.$primary;
     max-height: 0px;
     height: 100%;
     overflow: hidden;
@@ -228,7 +228,7 @@ $grid-rows: 3;
     flex-flow: column nowrap;
     justify-content: flex-end;
     transition: 0.5s ease-in-out;
-    border: 5px solid $primary;
+    border: 5px solid base.$primary;
 
     * {  
         transition: inherit;

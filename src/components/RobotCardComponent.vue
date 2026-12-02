@@ -1,10 +1,10 @@
 <script setup>
-import { defineProps } from 'vue';
 
 const props = defineProps({
   side: { // the default is right
     type: String,
-    required: false
+    required: false,
+    default: "right"
   },
   year: {
     type: String,
@@ -48,8 +48,8 @@ document.addEventListener("DOMContentLoaded", function () {
 });</script>
 
 <template>
-  <div class="row" :class="side">
-    <div class="card" :class="side" :id="year">
+  <div class="row" :class="props.side">
+    <div class="card" :class="props.side" :id="props.year">
       <div class="logo"><slot name="logo"></slot></div>
       <div class="img"><slot name="img"></slot></div>
       <div class="desc"><p><slot name="desc"></slot></p><span class="dots">...</span></div>
@@ -57,14 +57,14 @@ document.addEventListener("DOMContentLoaded", function () {
     </div>
     <div class="line">
       <div class="circle"></div>
-      <div class="link" :class="side"></div>
+      <div class="link" :class="props.side"></div>
     </div>
-    <div class="date" :class="side"><h2><slot name="date"></slot></h2></div>
+    <div class="date" :class="props.side"><h2><slot name="date"></slot></h2></div>
   </div>
 </template>
 
 <style scoped lang="scss">
-@import "../assets/base.scss";
+@use "../assets/base.scss";
 
 $line-distance : 50px;
 $circle-radius : 15px;
@@ -114,13 +114,13 @@ $circle-radius : 15px;
     cursor: pointer;
 
     i {
-      color: $accent;
+      color: base.$accent;
       transition: all 0.5s ease-out;
     }
   }
 
   a:hover {
-    color: $accent;
+    color: base.$accent;
     font-weight: 500;
   }
 
@@ -213,7 +213,7 @@ $circle-radius : 15px;
 .line {
   position: relative;
   grid-area: timeline;
-  background: $accent;
+  background: base.$accent;
   width: 4px;
   height: 100%;
 
@@ -224,7 +224,7 @@ $circle-radius : 15px;
     width: $circle-radius;
     height: $circle-radius;
     border-radius: 50%;
-    background: linear-gradient($accent, $orange);
+    background: linear-gradient(base.$accent, base.$orange);
     transform: translate(-50%, -50%);
   }
 
@@ -233,7 +233,7 @@ $circle-radius : 15px;
     top: 50%;
     left: calc(50% + $circle-radius/2 + 3px);
     width: $line-distance;
-    border-top: 5px dotted $accent;
+    border-top: 5px dotted base.$accent;
     transform: translateY(-50%);
   }
 
@@ -245,14 +245,14 @@ $circle-radius : 15px;
 // Styles specific to year
 
 .card { // DEFAULT
-  @include content($primary);
+  @include content(base.$primary);
 }
 
-#reefscape {
+#reefscape_2025 {
   @include content(#b2e6f4);
 }
 
-#crescendo {
+#crescendo_2024 {
   @include content(#aedaca);
 }
 

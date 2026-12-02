@@ -1,28 +1,6 @@
 <script setup>
 import SponsorsLogos from "./SponsorsLogos.vue";
-</script>
-<script>
-export default {
-  // FONCTIONS JAVASCRIPT QUI PERMETTENT DE DÉTECTER SI ON EST SUR UNE CERTAINE PAGE
-  // but : highlight le bouton de la page sur lequel on se trouve
-  methods: {
-    getBasePath() {
-      const pathArray = window.location.pathname.split("/");
-      // Supposons que le chemin de base soit le nom du dépôt, ici 'website'
-      return `/${pathArray[1]}`;
-    },
-    isActive(path) {
-      const basePath = this.getBasePath();
-      const currentPath = window.location.pathname;
-
-      // Vérifiez si le chemin est la racine et que le path spécifié est '/home.html'
-      if (currentPath === `${basePath}/` && path === "/home.html") {
-        return true;
-      }
-      return currentPath === `${basePath}${path}`;
-    },
-  },
-};
+import {isActive} from "../javascript/DetectActivePage.js";
 </script>
 
 <template>
@@ -61,21 +39,9 @@ export default {
               </a>
             </ul>
           </li>
-          <li>
-            <a :class="{ active: isActive('/robots/') }" href="/robots/"
-              >Robots</a
-            >
-          </li>
-          <li>
-            <a :class="{ active: isActive('/outreach/') }" href="/outreach/"
-              >Outreach</a
-            >
-          </li>
-          <li>
-            <a :class="{ active: isActive('/sponsors/') }" href="/sponsors/"
-              >Sponsors</a
-            >
-          </li>
+          <li><a :class="{ active: isActive('/robots/') }" href="/robots/">Robots</a></li>
+          <li><a :class="{ active: isActive('/outreach/') }" href="/outreach/">Outreach</a></li>
+          <li><a :class="{ active: isActive('/sponsors/') }" href="/sponsors/">Sponsors</a></li>
         </ul>
       </nav>
 
@@ -91,7 +57,7 @@ export default {
           <a href="https://www.facebook.com/stanrobotix6622" id="fb" target="”_blank”"
             ><span><i class="fa-brands fa-facebook-f"></i> </span
           ></a>
-          <a href="https://github.com/PragmaCube/Stan-Robotix-Source" id="linke" target="”_blank”"
+          <a href="https://github.com/stan-robotix-6622" id="github" target="”_blank”"
             ><span><i class="fa-brands fa-github"></i> </span
           ></a>
           <a href="mailto:stanrobotix@gmail.com" id="mail"
@@ -116,7 +82,7 @@ export default {
 </template>
 
 <style scoped lang="scss">
-@import "../assets/base.scss";
+@use "../assets/base.scss";
 
 main {
   position: relative;
@@ -132,7 +98,7 @@ h2 {
 
 hr {
   border-width: 0px;
-  border-top: 1px solid $primary;
+  border-top: 1px solid base.$primary;
   width: 50vw;
   margin: 10px auto;
 }
@@ -145,13 +111,13 @@ h5 {
 
   a {
     font-weight: 500;
-    color: $accent;
+    color: base.$accent;
     padding: 5px;
     border-radius: 10px;
   }
 
   a:hover {
-    background-color: $accent;
+    background-color: base.$accent;
     color: white;
   }
 }
@@ -159,8 +125,8 @@ h5 {
 footer {
   position: relative;
   z-index: 1;
-  outline: 1px solid $primary;
-  background-color: $background;
+  outline: 1px solid base.$primary;
+  background-color: base.$background;
   padding: 25px;
   margin: 25px 0px 25px;
   display: grid;
@@ -187,10 +153,10 @@ footer {
       h1 {
         font-size: 32px;
         line-height: 1.5;
-        color: $text;
+        color: base.$text;
 
         span {
-          background-color: $accent;
+          background-color: base.$accent;
           border-radius: 8vh;
           padding: 5px 0.6em;
           color: white;
@@ -250,22 +216,17 @@ footer {
         left: 0;
         display: block;
 
-        a:hover {
-          background-color: rgba($secondary, $alpha: 0.2);
-        }
-
         li {
-          color: $secondary;
+          color: base.$secondary;
           font-weight: 300;
           margin-left: 0px;
           clear: both;
-          width: 90%;
+          width: 100%;
         }
       }
     }
 
-    a,
-    p {
+    a, p {
       margin: 0;
       text-decoration: none;
       color: inherit;
@@ -277,20 +238,24 @@ footer {
       display: flex;
       justify-content: left;
       align-items: center;
-      outline: 0px solid $primary;
+      outline: 0px solid base.$primary;
       position: relative;
       z-index: 2;
     }
 
-    a:hover {
-      transition: all 0.5s ease;
-      background-color: rgba($secondary, $alpha: 0.2);
-      outline: 1px solid $secondary;
+    i {
+      margin-left: 1.5px;
     }
 
-    a.active {
+    a:hover {
+      transition: all 0.5s ease;
+      background-color: rgba(base.$secondary, $alpha: 0.2);
+      outline: 1px solid base.$secondary;
+    }
+
+    a.active, a.active>li {
       color: white;
-      background-color: $secondary;
+      background-color: base.$secondary;
     }
   }
 }
@@ -332,7 +297,7 @@ footer {
     a {
       position: relative;
       height: auto;
-      color: $text;
+      color: base.$text;
       width: 70px;
       display: flex;
       align-items: center;
@@ -341,8 +306,8 @@ footer {
 
     a:hover {
       span {
-        background-color: rgba($secondary, $alpha: 0.2);
-        outline: 1px solid $secondary;
+        background-color: rgba(base.$secondary, $alpha: 0.2);
+        outline: 1px solid base.$secondary;
       }
     }
   }
