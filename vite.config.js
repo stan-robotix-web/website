@@ -21,7 +21,7 @@ export default defineConfig({
     robots: resolve(import.meta.dirname, "robots/index.html"),
     about: resolve(import.meta.dirname, "about/index.html"),
     join: resolve(import.meta.dirname, "join/index.html"),
-    history: resolve(__dirname, "history/index.html"),
+    history: resolve(import.meta.dirname, "history/index.html"),
     wip: resolve(import.meta.dirname, "wip/index.html"),
     sponsors: resolve(import.meta.dirname, "sponsors/index.html"),
   },

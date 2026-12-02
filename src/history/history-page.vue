@@ -41,7 +41,7 @@ Nullam efficitur non urna at aliquam. Nunc euismod rhoncus leo et lacinia. Sed a
 </template>
 
 <style scoped lang="scss">
-@import "../assets/base.scss";
+@use "../assets/base.scss";
 
 h1 {
     font-size: min(13vw, 80px);
@@ -67,23 +67,23 @@ h3 {
   font-family: "New Amsterdam", sans-serif;
 
   a {
-    color: $accent;
+    color: base.$accent;
   }
 }
 
 .band {
-  background-color: $grey;
-  border: 10px solid $secondary;
+  background-color: base.$grey;
+  border: 10px solid base.$secondary;
   margin: auto;
   margin-top: 50px;
   width: 60%;
   padding: 0 15px;
 
   h3 {
-    color: $accent;
+    color: base.$accent;
 
     span {
-      color: $blue;
+      color: base.$blue;
     }
   }
 
@@ -104,7 +104,7 @@ h3 {
     font-size: large;
   }
   a span {
-    color: $blue;
+    color: base.$blue;
   }
 }
 </style>
