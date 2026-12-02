@@ -14,7 +14,7 @@ const props = defineProps({
 
 <template>
   <div>
-    <a :href="link" :target="target" rel="noopener noreferrer" class="img"><i class="fa-solid fa-location-arrow"></i>
+    <a :href="props.link" :target="props.target" rel="noopener noreferrer" class="img"><i class="fa-solid fa-location-arrow"></i>
       <slot name="img"></slot>
     </a>
     <div>
@@ -27,7 +27,7 @@ const props = defineProps({
       <h3>
         <slot name="title"></slot>
       </h3>
-      <a :href="link" :target="target" rel="noopener noreferrer">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
+      <a :href="props.link" :target="props.target" rel="noopener noreferrer">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
     </div>
   </div>
 </template>
