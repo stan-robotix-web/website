@@ -1,0 +1,1 @@
+var e=`/assets/2025_robot-CSQB25IE.jpg`;export{e as t};
