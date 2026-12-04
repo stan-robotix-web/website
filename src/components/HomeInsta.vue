@@ -1,18 +1,12 @@
 <script setup>
-(() => {
-  const d = document,
-    s = d.createElement("script");
-  s.type = "module";
-  s.src = "https://w.behold.so/widget.js";
-  d.head.append(s);
-})();
+import BeholdWidget from "@behold/vue";
 </script>
 
 <template>
   <section>
     <main>
       <h2>Instagram <i class="fa-brands fa-instagram"></i></h2>
-      <behold-widget feed-id="OXReOhMVH3clzilNHD0S"></behold-widget>
+      <BeholdWidget feedId="OXReOhMVH3clzilNHD0S" />
     </main>
   </section>
 </template>
