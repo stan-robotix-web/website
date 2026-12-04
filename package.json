@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite-ssg build",
     "preview": "vite preview",
     "deploy": "npm run build && npx gh-pages -d dist"
   },
@@ -15,6 +15,7 @@
   "devDependencies": {
     "@behold/vue": "^0.1.8",
     "@eslint/js": "^10.0.1",
+    "@unhead/vue": "^3.5.5",
     "@vitejs/plugin-vue": "^6.0.11",
     "eslint": "^10.16.0",
     "eslint-plugin-vue": "^10.13.0",
@@ -22,6 +23,7 @@
     "sass": "^1.108.2",
     "vite": "^8.4.0",
     "vite-plugin-vue-devtools": "^8.2.1",
+    "vite-ssg": "^29.0.0",
     "vue-eslint-parser": "^10.5.0"
   },
   "eslintConfig": {

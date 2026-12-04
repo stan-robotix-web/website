@@ -1,6 +1,6 @@
 import '../../src/assets/main.scss'
 
-import { createApp } from 'vue'
+import { ViteSSG } from 'vite-ssg/single-page'
 import About from './about-page.vue'
 
-createApp(About).mount('#app')
+export const createApp = ViteSSG(About)

@@ -1,6 +1,6 @@
 import '../../src/assets/main.scss'
 
-import { createApp } from 'vue'
+import { ViteSSG } from 'vite-ssg/single-page'
 import Outreach from './outreach-page.vue'
 
-createApp(Outreach).mount('#app')
+export const createApp = ViteSSG(Outreach)

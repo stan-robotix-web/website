@@ -1,6 +1,6 @@
 import '../../src/assets/main.scss'
 
-import { createApp } from 'vue'
-import App from './Join-page.vue'
+import { ViteSSG } from 'vite-ssg/single-page'
+import Join from './join-page.vue'
 
-createApp(App).mount('#app')
+export const createApp = ViteSSG(Join)
