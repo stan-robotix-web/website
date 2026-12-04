@@ -1,6 +1,6 @@
 import '../../src/assets/main.scss'
 
 import { createApp } from 'vue'
-import App from './Robots-page.vue'
+import Robots from './robots-page.vue'
 
-createApp(App).mount('#app')
+createApp(Robots).mount('#app')

@@ -1,6 +1,6 @@
 import '../../src/assets/main.scss'
 
 import { createApp } from 'vue'
-import App from './Join-page.vue'
+import Join from './join-page.vue'
 
-createApp(App).mount('#app')
+createApp(Join).mount('#app')
