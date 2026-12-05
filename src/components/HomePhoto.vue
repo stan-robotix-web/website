@@ -6,7 +6,7 @@
   <section>
     <main>
       <!-- TODO-Content: photo date and description -->
-      <h5> April 11, 2026 - Team Photo</h5>
+      <h5>April 11, 2026 - Team Photo</h5>
     </main>
   </section>
 </template>
