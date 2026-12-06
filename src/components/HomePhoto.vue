@@ -38,12 +38,12 @@ main {
   flex-flow: row-reverse;
   align-items: flex-end;
   border-radius: 10px;
-  // box-shadow: 0px 10px 12px rgba(base.$text, base.$alpha: 0.4);
+  box-shadow: 0px 10px 12px rgba(base.$text, $alpha: 0.4);
 }
 
 h5 {
   color: base.$background;
-  text-shadow: 1px 1px 0px rgba(base.$text, base.$alpha: 0.8);
+  text-shadow: 1px 1px 0px rgba(base.$text, $alpha: 0.8);
   font-weight: 400;
   display: inline;
   font-size: 16px;
