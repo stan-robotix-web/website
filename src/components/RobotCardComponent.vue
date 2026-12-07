@@ -45,7 +45,7 @@ document.addEventListener("DOMContentLoaded", function () {
     dots.addEventListener('click', toggleText);
     button.addEventListener('click', toggleText);
   });
-});</script>
+}, {once : true});</script>
 
 <template>
   <div class="row" :class="props.side">
