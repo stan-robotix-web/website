@@ -140,4 +140,20 @@ nav {
     transform: translateX(-50%) translateY(-10px);
   }
 }
+
+@media screen and (max-width: 1400px) {
+  .timeline {
+    width: min-content;
+    margin: auto;
+
+    .arrow {
+      position: absolute;
+      left: 50%;
+      font-size: 32px;
+      width: min-content;
+      color: base.$accent;
+      transform: translateX(-349.5px) translateY(-10px);
+    }
+  }
+}
 </style>

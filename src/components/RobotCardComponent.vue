@@ -132,6 +132,7 @@ $circle-radius : 15px;
 
     p {
       text-align: justify;
+      margin-bottom: 0;
     }
 
     .dots {
@@ -236,10 +237,6 @@ $circle-radius : 15px;
     border-top: 5px dotted base.$accent;
     transform: translateY(-50%);
   }
-
-  .link.left {
-    left: calc(50% - $line-distance - $circle-radius/2 - 3px);
-  }
 }
 
 // Styles specific to year
@@ -256,4 +253,38 @@ $circle-radius : 15px;
   @include content(#aedaca);
 }
 
+@media screen and (min-width: 1400px) {
+  // Only switch the link site is the scree is wide enough to have cards on both sides of the timeline
+  .line .link.left {
+    left: calc(50% - $line-distance - $circle-radius/2 - 3px);
+  }
+}
+
+@media screen and (max-width: 1400px) {
+  .row, .row.left{
+    grid-template-columns:  4px 1fr;
+    grid-template-rows: 80px 1fr;
+    grid-template-areas:
+      "timeline date"
+      "timeline card";
+  }
+
+  .date {
+    text-align: center;
+
+    h2 {
+      display: inline;
+      position: initial;
+      margin: 0 auto;
+    }
+  }
+
+  .card.left {
+    grid-template-columns: 2fr 3fr;
+    grid-template-areas:
+      "logo img"
+      "desc desc"
+      "button button";
+  }
+}
 </style>
