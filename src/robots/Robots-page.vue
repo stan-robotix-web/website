@@ -4,6 +4,22 @@ import BaseFooter from '../../src/components/BaseFooter.vue';
 import RobotCardComponent from '../../src/components/RobotCardComponent.vue';
 </script>
 
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const nav = document.getElementById("table-of-contents");
+
+  console.log(nav.scrollHeight, nav.scrollWidth);
+  if (nav.scrollWidth <= 700)
+  {
+    nav.classList.add("narrow");
+    const anchors = nav.querySelectorAll("a");
+    anchors.forEach(anchor => {
+      anchor.querySelector(".logo").style.display = "none";
+    });
+  }
+}, {once : true});
+</script>
+
 <template>
 
   <BaseHeader />
@@ -11,7 +27,7 @@ import RobotCardComponent from '../../src/components/RobotCardComponent.vue';
   <main>
     <h1>Robots</h1>
 
-    <nav>
+    <nav id="table-of-contents">
       <a href="#reefscape_2025">
         <h2>2025</h2>
         <img src="../components/images/Competition_logos/2025_REEFSCAPE/2025_logo_text.png" class="logo"
@@ -124,6 +140,15 @@ nav {
 
   img {
     height: 100px;
+  }
+}
+
+nav.narrow {
+  flex-direction: column;
+
+  h2 {
+    margin: 0;
+    text-align: center;
   }
 }
 
