@@ -50,16 +50,28 @@ document.addEventListener("DOMContentLoaded", function () {
 <template>
   <div class="row" :class="props.side">
     <div class="card" :class="props.side" :id="props.year">
-      <div class="logo"><slot name="logo"></slot></div>
-      <div class="img"><slot name="img"></slot></div>
-      <div class="desc"><p><slot name="desc"></slot></p><span class="dots">...</span></div>
+      <div class="logo">
+        <slot name="logo"></slot>
+      </div>
+      <div class="img">
+        <slot name="img"></slot>
+      </div>
+      <div class="desc">
+        <p>
+          <slot name="desc"></slot>
+        </p><span class="dots">...</span>
+      </div>
       <a>Read more <i class="fa-solid fa-chevron-down"></i></a>
     </div>
     <div class="line">
       <div class="circle"></div>
       <div class="link" :class="props.side"></div>
     </div>
-    <div class="date" :class="props.side"><h2><slot name="date"></slot></h2></div>
+    <div class="date" :class="props.side">
+      <h2>
+        <slot name="date"></slot>
+      </h2>
+    </div>
   </div>
 </template>
 
@@ -165,7 +177,7 @@ $circle-radius : 15px;
     align-items: center;
   }
 
-  .img > * {
+  .img>* {
     border-radius: 10px;
   }
 }
@@ -205,7 +217,7 @@ $circle-radius : 15px;
 
   &.left {
     h2 {
-      left:30px;
+      left: 30px;
     }
   }
 }
@@ -244,7 +256,8 @@ $circle-radius : 15px;
 
 // Styles specific to year
 
-.card { // DEFAULT
+.card {
+  // DEFAULT
   @include content(base.$primary);
 }
 
@@ -255,5 +268,4 @@ $circle-radius : 15px;
 #crescendo_2024 {
   @include content(#aedaca);
 }
-
 </style>

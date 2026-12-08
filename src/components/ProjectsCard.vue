@@ -3,7 +3,7 @@
 
 <template>
   <div>
-      <slot name="img" class="img"></slot>
+    <slot name="img" class="img"></slot>
     <div>
       <h4>
         <slot name="tag"></slot>

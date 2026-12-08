@@ -26,7 +26,7 @@ main {
   margin: auto;
 }
 
-main > h2 {
+main>h2 {
   font-weight: 600;
   font-size: 300%;
   line-height: 140%;

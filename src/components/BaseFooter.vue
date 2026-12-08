@@ -1,18 +1,13 @@
 <script setup>
 import SponsorsLogos from "./SponsorsLogos.vue";
-import {isActive} from "../javascript/DetectActivePage.js";
+import { isActive } from "../javascript/DetectActivePage.js";
 </script>
 
 <template>
   <main>
     <footer>
       <a href="/">
-        <img
-          alt="logo"
-          class="logo"
-          src="../components/icons/Logotix-Bluetext.svg"
-          height="150px"
-        />
+        <img alt="logo" class="logo" src="../components/icons/Logotix-Bluetext.svg" height="150px" />
         <div>
           <h1>Stan <span>Robotix</span></h1>
           <h3>Team 6622</h3>
@@ -48,21 +43,19 @@ import {isActive} from "../javascript/DetectActivePage.js";
       <!-- TODO-Content : add links -->
       <div class="contact">
         <div class="icons">
-          <a href="https://www.instagram.com/stan.robotix.6622/" id="insta" target="”_blank”"
-            ><span><i class="fa-brands fa-instagram"></i> </span
-          ></a>
-          <a href="https://ca.linkedin.com/company/stanrobotix" id="linke" target="”_blank”"
-            ><span><i class="fa-brands fa-linkedin-in"></i> </span
-          ></a>
-          <a href="https://www.facebook.com/stanrobotix6622" id="fb" target="”_blank”"
-            ><span><i class="fa-brands fa-facebook-f"></i> </span
-          ></a>
-          <a href="https://github.com/stan-robotix-6622" id="github" target="”_blank”"
-            ><span><i class="fa-brands fa-github"></i> </span
-          ></a>
-          <a href="mailto:stanrobotix@gmail.com" id="mail"
-            ><span><i class="fa-regular fa-envelope"></i> </span
-          ></a>
+          <a href="https://www.instagram.com/stan.robotix.6622/" id="insta" target="”_blank”">
+            <span><i class="fa-brands fa-instagram"></i></span>
+          </a>
+          <a href="https://ca.linkedin.com/company/stanrobotix" id="linke" target="”_blank”">
+            <span><i class="fa-brands fa-linkedin-in"></i></span>
+          </a>
+          <a href="https://www.facebook.com/stanrobotix6622" id="fb" target="”_blank”">
+            <span><i class="fa-brands fa-facebook-f"></i></span>
+          </a>
+          <a href="https://github.com/stan-robotix-6622" id="github" target="”_blank”">
+            <span><i class="fa-brands fa-github"></i></span>
+          </a>
+          <a href="mailto:stanrobotix@gmail.com" id="mail"><span><i class="fa-regular fa-envelope"></i></span></a>
         </div>
       </div>
     </footer>
@@ -74,9 +67,7 @@ import {isActive} from "../javascript/DetectActivePage.js";
 
     <h5>
       View site source on
-      <a href="https://github.com/Stan-Robotix/website" target="”_blank”"
-        >Github <i class="fa-brands fa-github"></i
-      ></a>
+      <a href="https://github.com/Stan-Robotix/website" target="”_blank”">Github <i class="fa-brands fa-github"></i></a>
     </h5>
   </main>
 </template>
@@ -226,7 +217,8 @@ footer {
       }
     }
 
-    a, p {
+    a,
+    p {
       margin: 0;
       text-decoration: none;
       color: inherit;
@@ -253,7 +245,8 @@ footer {
       outline: 1px solid base.$secondary;
     }
 
-    a.active, a.active>li {
+    a.active,
+    a.active>li {
       color: white;
       background-color: base.$secondary;
     }

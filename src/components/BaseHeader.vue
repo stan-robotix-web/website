@@ -4,15 +4,15 @@ import BaseNav from './BaseNav.vue'
 
 <template>
   <header>
-    <a href="/"><img alt="logo" class="logo" src="../components/icons/Nombrotix.svg" height="100px"/></a>
-    
+    <a href="/"><img alt="logo" class="logo" src="../components/icons/Nombrotix.svg" height="100px" /></a>
+
     <div class="icons">
       <a href="https://www.instagram.com/stan.robotix.6622/" target="”_blank”"><i class="fa-brands fa-instagram"></i></a>
       <a href="https://www.facebook.com/stanrobotix6622" target="”_blank”"><i class="fa-brands fa-facebook"></i></a>
       <a href="mailto:stanrobotix@gmail.com"><i class="fa-regular fa-envelope"></i></a>
       <a href="https://ca.linkedin.com/company/stanrobotix" target="”_blank”"><i class="fa-brands fa-linkedin"></i></a>
     </div>
-    <BaseNav/>
+    <BaseNav />
   </header>
 </template>
 
@@ -35,7 +35,7 @@ header *:last-child {
 }
 
 header a {
-  height:100px;
+  height: 100px;
 
   svg {
     color: blue;
@@ -48,7 +48,7 @@ header a {
   justify-content: center;
   align-content: space-evenly;
   align-items: center;
-  flex-flow:column ;
+  flex-flow: column;
   flex-wrap: wrap;
   font-size: 25px;
   gap: 15px;

@@ -11,7 +11,7 @@ import NewsCardUnclick from "./NewsCardUnclick.vue";
       <!-- TODO-Content: Complete with events and possibly links to learn more if needed ; if not, use NewsCardUnclick -->
       <NewsCardClickable link="/wip/">
         <template v-slot:img>
-          <img src="../components/images/Robot_images/2025_robot.jpg"/>
+          <img src="../components/images/Robot_images/2025_robot.jpg" />
         </template>
         <template v-slot:tag>Event</template>
         <template v-slot:date>March 6, 2025</template>
@@ -22,19 +22,20 @@ import NewsCardUnclick from "./NewsCardUnclick.vue";
 
       <NewsCardUnclick>
         <template v-slot:img>
-          <img class="img" src="../components/images/Robot_images/2025_GalaRobot.jpg"/>
+          <img class="img" src="../components/images/Robot_images/2025_GalaRobot.jpg" />
         </template>
         <template v-slot:tag>Event</template>
         <template v-slot:date>June 18, 2025</template>
         <template v-slot:title>Our robot at the Gala</template>
         <template v-slot:desc>
-          Our students decorated and drove the team's robot the our school gala. The idea behind this was to show everyone how cool robotics is and how far you can go making robots.
+          Our students decorated and drove the team's robot the our school gala. The idea behind this was to show
+          everyone how cool robotics is and how far you can go making robots.
         </template>
       </NewsCardUnclick>
 
       <NewsCardClickable link="https://lesserpuariens.com/" target="Serpuarien">
         <template v-slot:img>
-          <img src="../components/images/Outreach_images/Serpuarien-2025.JPG"/>
+          <img src="../components/images/Outreach_images/Serpuarien-2025.JPG" />
         </template>
         <template v-slot:tag>Outreach</template>
         <template v-slot:date>Fall 2024</template>
@@ -54,7 +55,7 @@ main {
   margin: auto;
   padding: 15px;
 
-  > h2 {
+  >h2 {
     font-weight: 600;
     font-size: 300%;
     line-height: 125%;
@@ -75,7 +76,7 @@ main {
   align-items: center;
   gap: 20px;
 
-  > div {
+  >div {
     width: auto;
     max-width: 600px;
     min-width: 200px;

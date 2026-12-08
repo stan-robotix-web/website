@@ -13,12 +13,7 @@ import HomeInstaFeed from "../components/HomeInsta.vue";
   <main>
     <h1>Stan <span>Robotix</span></h1>
     <h3>Team 6622</h3>
-    <img
-      alt="logo"
-      class="logo"
-      src="../components/icons/Logotix-Bluetext.svg"
-      height="200px"
-    />
+    <img alt="logo" class="logo" src="../components/icons/Logotix-Bluetext.svg" height="200px" />
     <HomeRecently />
     <HomePhoto />
     <HomeInstaFeed />

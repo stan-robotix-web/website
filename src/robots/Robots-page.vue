@@ -61,8 +61,9 @@ import RobotCardComponent from '../../src/components/RobotCardComponent.vue';
       <i class="fa-solid fa-chevron-up arrow"></i>
       <RobotCardComponent side="right" year="rebuilt_2026">
         <template v-slot:logo>
-          <img src="../components/images/Competition_logos/2026_REBUILT/Vertical/first_age_frc_rebuilt_logo_vertical_rgb_fullcolor.png" min-width="116px"
-            width="100%">
+          <img
+            src="../components/images/Competition_logos/2026_REBUILT/Vertical/first_age_frc_rebuilt_logo_vertical_rgb_fullcolor.png"
+            min-width="116px" width="100%">
         </template>
         <template v-slot:img>
           <img src="../components/images/Robot_images/2026_robot.jpg" width="100%">
